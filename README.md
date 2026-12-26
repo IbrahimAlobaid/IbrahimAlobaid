@@ -1,148 +1,69 @@
-<div align="center">
+<p align="center">
+  <a href="https://ibrahim-dev.me/ar/">
+    <picture>
+      <source media="(max-width: 640px)" srcset="./assets/identity-mobile.svg">
+      <img src="./assets/identity.svg" width="100%" alt="إبراهيم العبيد | مهندس ذكاء اصطناعي وبيانات · Ibrahim Alobaid | AI &amp; Data Engineer">
+    </picture>
+  </a>
+</p>
 
-![Ibrahim Alobaid — AI Engineer](./assets/profile-header.svg)
+<p align="center" dir="ltr">
+  <a href="./README.en.md"><strong>English</strong></a> &nbsp; · &nbsp;
+  <a href="https://ibrahim-dev.me/ar/">موقعي</a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/ibrahimalobaid44/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="mailto:ibrahim.alobid44@gmail.com">راسلني</a>
+</p>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=900&color=2DD4BF&center=true&vCenter=true&width=760&lines=Building+intelligent+systems+that+work+beyond+the+demo;Real-time+Voice+AI+%7C+LLM+Systems+%7C+Computer+Vision;Turning+research+ideas+into+reliable+AI+products)](https://git.io/typing-svg)
+<p dir="rtl" align="right">أنا <strong>إبراهيم العبيد</strong>، مهندس ذكاء اصطناعي وبيانات من حلب. أقود في <strong>Cardiac Rhythm</strong> فريقًا يطوّر منصة لمتابعة أجهزة القلب عن بُعد. وشاركت في تأسيس <a href="https://ibrahim-dev.me/ar/#community">مجتمع الذكاء الاصطناعي السوري</a>، وأدرّب طلاب جامعة حلب على بناء نماذجهم واختبارها.</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ibrahimalobaid44/)
-[![Kaggle](https://img.shields.io/badge/Kaggle-Notebooks%20Expert-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/ibrahimalobaid)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/IbrahimAlobaid)
-[![Telegram](https://img.shields.io/badge/AI%20Community-Join-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/AIworkshop_ite)
+<h2 dir="rtl" align="right">مشاريع مختارة</h2>
 
-</div>
+<p><img src="./assets/cardiac-review.svg" alt="متابعة أجهزة القلب عن بُعد" width="100%"></p>
 
-## About me
+<p dir="rtl" align="right">نحلّل تقارير أجهزة القلب المزروعة ونرتّب التنبيهات حسب الأولوية، فيعرف الطبيب أيّ التقارير يراجع أولًا ويبقى القرار الطبي له.</p>
 
-I am an **AI Engineer at Amani AI** and an **AI master's researcher at Aleppo University**, focused on building production-minded intelligent systems not isolated model demos.
+<p><img src="./assets/voice.svg" alt="وكلاء صوتيون بالعربية والإنجليزية والتركية" width="100%"></p>
 
-My work sits at the intersection of **real-time Voice AI, LLM-powered automation, multimodal systems, Computer Vision, and reliable data pipelines**. I enjoy taking an idea from research and evaluation through backend integration, deployment, observability, and real-world iteration.
+<p dir="rtl" align="right">ماذا يحدث حين يقاطع المتّصل الوكيل الصوتي؟ في <strong>Amani AI</strong> طوّرت وكيلًا يتحقّق من هوية المتّصل بالعربية والإنجليزية والتركية. استخدمت <strong>Pipecat</strong> و<strong>WebRTC</strong> لبثّ الصوت، وجعلت الوكيل يتوقّف عن الردّ عندما يقاطعه المتحدّث.</p>
 
-- Building low-latency, multilingual voice agents with **WebRTC, Pipecat, STT, LLMs, and TTS**
-- Engineering **RAG, agentic workflows, tool use, and structured LLM pipelines**
-- Developing applied **Computer Vision and multimodal AI** systems
-- Designing production APIs and data platforms with **FastAPI, PostgreSQL, Docker, and cloud services**
-- Teaching practical AI and helping grow the developer community in Aleppo
+<p><img src="./assets/entity-resolution.svg" alt="مطابقة الكيانات لمكافحة غسل الأموال" width="100%"></p>
 
-> **Current principle:** A useful AI system is measured by reliability, latency, evaluation quality, and user impact—not only model accuracy.
+<p dir="rtl" align="right">قد يظهر الشخص نفسه بأسماء مختلفة في عدّة قوائم. في <strong>Amani AI</strong> بنيت نظامًا يجمع قوائم العقوبات والمراقبة من <strong>أكثر من ١٥٠ مصدرًا</strong>، ويوحّد صيغ السجلّات ويجمع ما يعود منها إلى الشخص أو الجهة نفسها في ملف واحد.</p>
 
-## Featured work
+<p><img src="./assets/sensor-fusion.svg" alt="إدراك محيط السيارة ذاتية القيادة" width="100%"></p>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<p dir="rtl" align="right">في مشروع تخرّجي بجامعة حلب، دمجت بيانات الكاميرات والليدار والرادار ووحدة القياس بالقصور الذاتي لتتبّع الأجسام حول السيارة. اختبرت المنظومة على بيانات <strong>KITTI</strong> وفي محاكي <strong>CARLA</strong>.</p>
 
-### [AI Camp  - University of Aleppo](https://github.com/IbrahimAlobaid/AI-Camp)
+<p><a href="https://github.com/IbrahimAlobaid/quran-hifz-tajweed"><img src="./assets/lawh.svg" alt="لوح لحفظ القرآن ومراجعته، افتح المستودع" width="100%"></a></p>
 
-A practical six-session AI program covering **Machine Learning, Deep Learning, Computer Vision, NLP, LLM systems, and Voice Agents**, with notebooks and end-to-end projects.
+<p dir="rtl" align="right">بنيت <a href="https://github.com/IbrahimAlobaid/quran-hifz-tajweed"><strong>لوح</strong></a> ليجمع الحفظ والمراجعة وتحليل التلاوة. تختار الآيات والقارئ وعدد مرات التكرار، ويضيء النص كلمةً كلمةً مع صوت القارئ. وتحدّد لك خطة الحفظ ما تراجعه كل يوم.</p>
 
-`Education` `PyTorch` `Transformers` `RAG` `Pipecat`
+<p dir="rtl" align="right"><a href="https://ibrahim-dev.me/ar/#work">تفاصيل المشاريع على موقعي ←</a></p>
 
-</td>
-<td width="50%" valign="top">
+<h2 dir="rtl" align="right">مستودعات مفتوحة المصدر</h2>
 
-### [LaTeX OCR with Qwen 3.5](https://github.com/IbrahimAlobaid/LaTeX-OCR-with-Qwen-3.5)
+<p dir="rtl" align="right"><a href="https://github.com/IbrahimAlobid2/DocumentProcessingRetrieval"><strong>البحث في المستندات</strong></a> · خدمة تقسّم المستندات إلى مقاطع وتسترجع المقاطع الأقرب إلى معنى السؤال باستخدام FastAPI وQdrant.</p>
 
-A local multimodal application that converts equation images into clean, renderable LaTeX using **Qwen vision capabilities, Ollama, and Streamlit**.
+<p dir="rtl" align="right"><a href="https://github.com/IbrahimAlobid2/Smart-Procurement-Agents"><strong>وكلاء المشتريات</strong></a> · يبحث الوكلاء في متاجر إلكترونية ويجمعون مواصفات المنتجات وأسعارها في تقرير واحد.</p>
 
-`Multimodal AI` `OCR` `Qwen` `Ollama` `Streamlit`
+<p dir="rtl" align="right"><a href="https://github.com/IbrahimAlobid2/smart-tracker"><strong>تتبّع الأجسام</strong></a> · واجهة عربية لتتبّع الأجسام في الفيديو وتقدير سرعتها وعدّ ما يعبر منها خطًا محدّدًا.</p>
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<p dir="rtl" align="right"><a href="https://github.com/IbrahimAlobaid/LaTeX-OCR-with-Qwen-3.5"><strong>قراءة المعادلات</strong></a> · يحوّل التطبيق صورة المعادلة إلى شيفرة LaTeX ويعرض النتيجة مباشرة باستخدام Qwen وStreamlit.</p>
 
-### [Martyrs Archive](https://github.com/IbrahimAlobaid/archive-of-martyrs)
+<p dir="rtl" align="right"><a href="https://github.com/IbrahimAlobaid/Ambulance-Operations-in-Northwest-Syria-Dataset-Pipeline"><strong>بيانات الإسعاف في شمال غرب سوريا</strong></a> · يجمع ملفات العمليات الشهرية من HDX وينظّفها ويدمجها في ملف واحد للتحليل.</p>
 
-An Arabic-first memorial platform with a production-oriented architecture: **Next.js, FastAPI, PostgreSQL, JWT, Cloudinary, tests, and Docker**.
+<h2 dir="rtl" align="right">مقالات وورشات</h2>
 
-`FastAPI` `Next.js` `PostgreSQL` `Docker` `RTL`
+<p dir="rtl" align="right"><a href="https://ibrahim-dev.me/ar/articles/voice-ai-engineering/"><strong>هندسة الوكلاء الصوتيين</strong></a> · ١٦ مقالة أشرح فيها كيف ينتقل الصوت من الميكروفون إلى النموذج، وكيف نعالج المقاطعات ونقيس زمن الاستجابة.</p>
 
-</td>
-<td width="50%" valign="top">
+<p dir="rtl" align="right"><a href="https://ibrahim-dev.me/ar/articles/neural-networks/"><strong>كيف تتعلّم الشبكات العصبونية؟</strong></a> · تجارب تفاعلية تبدأ بأربعة أمثلة لتتتبّع كيف تتغيّر أوزان الشبكة مع كل خطوة تدريب.</p>
 
-### [Humanitarian Data Pipeline](https://github.com/IbrahimAlobaid/Ambulance-Operations-in-Northwest-Syria-Dataset-Pipeline)
+<p dir="rtl" align="right"><a href="https://github.com/IbrahimAlobaid/AI-Camp"><strong>معسكر الذكاء الاصطناعي في جامعة حلب</strong></a> · دفاتر برمجية ومشاريع لستّ جلسات، من تدريب أوّل نموذج إلى بناء وكيل صوتي.</p>
 
-An automated pipeline that collects, cleans, enriches, and merges HDX ambulance-operation data from Northwest Syria into an analysis-ready dataset.
+<hr>
 
-`Python` `Pandas` `ETL` `HDX API` `Humanitarian Data`
-
-</td>
-</tr>
-</table>
-
-## What I build
-
-```mermaid
-flowchart LR
-    A[Research & Data] --> B[Models & Evaluation]
-    B --> C[APIs & Real-time Systems]
-    C --> D[Deployment & Observability]
-    D --> E[Useful AI Products]
-```
-
-| Focus | What it means in my work |
-|---|---|
-| **Voice & Conversational AI** | Streaming audio, multilingual STT/TTS, turn-taking, WebRTC, Pipecat, latency evaluation |
-| **LLM Engineering** | RAG, tool calling, agent graphs, structured outputs, evaluation, local and hosted models |
-| **Computer Vision** | Depth estimation, liveness detection, OCR, multimodal reasoning, 3D reconstruction research |
-| **AI Backend Systems** | FastAPI services, async workflows, queues, PostgreSQL, Docker, testing, operational documentation |
-| **Data Engineering** | Collection pipelines, normalization, validation, provenance, large-scale AML and public-data ingestion |
-
-## Technology stack
-
-<div align="center">
-
-### AI, ML & data
-
-![AI Stack](https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv)
-
-### Backend, infrastructure & product
-
-![Engineering Stack](https://skillicons.dev/icons?i=fastapi,postgres,redis,docker,git,github,linux,react,nextjs,ts)
-
-</div>
-
-**Also working with:** LangChain · LangGraph · Hugging Face · Pipecat · WebRTC · Ollama · OpenAI APIs · SQLAlchemy · Alembic · Celery · Elasticsearch · Streamlit · NumPy · Pandas
-
-## Current research and engineering interests
-
-- **Real-time Voice AI:** natural turn-taking, low-latency inference, multilingual systems, and self-hosted speech models
-- **Modern LLM systems:** architecture, efficient adaptation, RAG, agents, evaluation, and production reliability
-- **Multimodal intelligence:** vision-language models, depth estimation, spatial understanding, and human-centered interfaces
-- **AI for meaningful problems:** education, accessibility, humanitarian data, healthcare workflows, and community tools
-
-## GitHub & Kaggle
-
-<div align="center">
-
-![Ibrahim Alobaid engineering overview](./assets/github-overview.svg)
-
-![Contribution Activity](https://github-readme-activity-graph.vercel.app/graph?username=IbrahimAlobaid&bg_color=0D1117&color=C9D1D9&line=2DD4BF&point=22D3EE&area=true&hide_border=true)
-
-</div>
-
-On Kaggle, I am a **Notebooks Expert**, sharing practical Data Science and Machine Learning work.
-
-## Community & teaching
-
-I believe technical depth becomes more valuable when it is shared clearly. Alongside engineering, I create practical AI learning experiences and support developer communities in Aleppo.
-
-- AI educator and workshop facilitator at the **University of Aleppo**
-- Builder of a hands-on AI curriculum spanning ML, DL, CV, NLP, LLMs, and Voice AI
-- Founder and community builder at **Aleppo Dev Community**
-- Contributor to Arabic technical education through workshops, projects, and learning resources
-
-## Let's connect
-
-I am interested in collaborations around **LLM systems, Voice AI, multimodal applications, Computer Vision research, and AI education**.
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/Let's_connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ibrahimalobaid44/)
-[![Kaggle](https://img.shields.io/badge/Explore_my_Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/ibrahimalobaid)
-
-![Profile Views](https://komarev.com/ghpvc/?username=IbrahimAlobaid&style=for-the-badge&color=0E7490&label=PROFILE+VIEWS)
-
-![Ibrahim Alobaid profile footer](./assets/profile-footer.svg)
-
-</div>
+<p align="center" dir="ltr">
+  <a href="https://ibrahim-dev.me/ar/"><strong>ibrahim-dev.me</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.kaggle.com/ibrahimalobaid">Kaggle</a> &nbsp; · &nbsp;
+  <a href="mailto:ibrahim.alobid44@gmail.com">Email</a>
+</p>
